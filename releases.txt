@@ -1,1 +1,9 @@
 0.4.0
+
+Mac preview. This build is not notarized by Apple.
+
+Highlight text on a page and press ⇧⌘U to hear it read aloud. Choose a Mac voice and adjust the speed as you listen.
+
+Make Trelway your default browser in Settings. Links from other apps open in the same window.
+
+Review new versions here or check from the Trelway menu. Background checks read a small text file twice a day.
